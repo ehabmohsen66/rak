@@ -1,6 +1,6 @@
 import React from 'react';
 import { BrandLogo } from './BrandLogo';
-import { ArrowUp, Mail, MapPin, Shield } from 'lucide-react';
+import { ArrowUp, Mail, MapPin } from 'lucide-react';
 import { useCms } from '../lib/cmsContext';
 import { formatWhatsAppHref, getActiveSocialLinks, WhatsAppIcon } from '../lib/socialLinks';
 import { LEBANON_SERVICE_PAGES } from '../data/lebanonServicePages';
@@ -148,15 +148,6 @@ export const Footer = ({
           </div>
 
           <div className="flex flex-wrap items-center gap-6">
-            <a
-              href="/admin"
-              rel="nofollow"
-              onClick={(e) => { e.preventDefault(); setActiveTab('admin', '/admin'); window.scrollTo({ top: 0, behavior: 'smooth' }); }}
-              className="inline-flex items-center space-x-1.5 text-slate-300 hover:text-rak-magenta transition-colors cursor-pointer font-mono text-[11px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-rak-magenta rounded px-1"
-            >
-              <Shield className="w-3.5 h-3.5 text-rak-magenta" />
-              <span>CMS Portal</span>
-            </a>
             <button
               type="button"
               onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
